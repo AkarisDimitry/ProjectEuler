@@ -24,7 +24,7 @@ def P22(N=10000, v=False):
 	'''
 
 	# === 1 line solution === #
-	return sum([ sum([{ n:i+1 for i, n in enumerate(['A', 'B', 'C', 'D', 'E','F', 'G', 'H', 'I', 'J','K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z',] ) }[n1] for n1 in n[1:-1]])*(i+1) for i, n in enumerate( sorted(list(open(str(Path(__file__).resolve().parents[1] / "files" / 'problem22.txt')))[0].split(',')) ) ]) 
+	return sum([ sum([{ n:i+1 for i, n in enumerate(['A', 'B', 'C', 'D', 'E','F', 'G', 'H', 'I', 'J','K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z',] ) }[n1] for n1 in n[1:-1]])*(i+1) for i, n in enumerate( sorted(list(open(str(Path(__file__).resolve().parents[1] / "files" / 'problem22.txt')))[0].split(',')) ) ])
 
 	'''
 	#=== 3 lines solution ===#
