@@ -1,0 +1,1039 @@
+{
+  "first_100": [
+    {
+      "number": 1,
+      "title": "Multiples of 3 and 5",
+      "topic": "Arithmetic",
+      "source_files": []
+    },
+    {
+      "number": 2,
+      "title": "Even Fibonacci numbers",
+      "topic": "Sequences",
+      "source_files": [
+        "p2.py"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Largest prime factor",
+      "topic": "Number Theory",
+      "source_files": [
+        "p3.py"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Largest palindrome product",
+      "topic": "Arithmetic",
+      "source_files": [
+        "p4.py"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Smallest multiple",
+      "topic": "Arithmetic",
+      "source_files": [
+        "p5.py"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Sum square difference",
+      "topic": "Algebra",
+      "source_files": [
+        "p6.py"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "10,001st prime",
+      "topic": "Number Theory",
+      "source_files": [
+        "p7.py"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Largest product in a series",
+      "topic": "Arithmetic",
+      "source_files": [
+        "p8.py"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Special Pythagorean triplet",
+      "topic": "Geometry",
+      "source_files": [
+        "p9.py"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Summation of primes",
+      "topic": "Number Theory",
+      "source_files": [
+        "p10.py"
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Largest product in a grid",
+      "topic": "Arrays",
+      "source_files": [
+        "p11.py"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Highly divisible triangular number",
+      "topic": "Number Theory",
+      "source_files": [
+        "p12.py"
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Large sum",
+      "topic": "Arithmetic",
+      "source_files": [
+        "p13.py"
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Longest Collatz sequence",
+      "topic": "Sequences",
+      "source_files": [
+        "p14.py"
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Lattice paths",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P15.cpp",
+        "p15.py"
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Power digit sum",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P16.py"
+      ]
+    },
+    {
+      "number": 17,
+      "title": "Number letter counts",
+      "topic": "String Manipulation",
+      "source_files": []
+    },
+    {
+      "number": 18,
+      "title": "Maximum path sum I",
+      "topic": "Dynamic Programming",
+      "source_files": [
+        "P18.py"
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Counting Sundays",
+      "topic": "Date and Time",
+      "source_files": [
+        "p19.py"
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Factorial digit sum",
+      "topic": "Arithmetic",
+      "source_files": []
+    },
+    {
+      "number": 21,
+      "title": "Amicable numbers",
+      "topic": "Number Theory",
+      "source_files": [
+        "P21.py"
+      ]
+    },
+    {
+      "number": 22,
+      "title": "Names scores",
+      "topic": "String Manipulation",
+      "source_files": [
+        "P22.py"
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Non-abundant sums",
+      "topic": "Number Theory",
+      "source_files": [
+        "P23.py"
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Lexicographic permutations",
+      "topic": "Permutations",
+      "source_files": [
+        "P24.py"
+      ]
+    },
+    {
+      "number": 25,
+      "title": "1000-digit Fibonacci number",
+      "topic": "Sequences",
+      "source_files": [
+        "P25.py"
+      ]
+    },
+    {
+      "number": 26,
+      "title": "Reciprocal cycles",
+      "topic": "Number Theory",
+      "source_files": [
+        "P26.py"
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Quadratic primes",
+      "topic": "Number Theory",
+      "source_files": [
+        "P27.py"
+      ]
+    },
+    {
+      "number": 28,
+      "title": "Number spiral diagonals",
+      "topic": "Patterns and Sequences",
+      "source_files": [
+        "P28.py"
+      ]
+    },
+    {
+      "number": 29,
+      "title": "Distinct powers",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P29.py"
+      ]
+    },
+    {
+      "number": 30,
+      "title": "Digit fifth powers",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P30.py"
+      ]
+    },
+    {
+      "number": 31,
+      "title": "Coin sums",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P31.py"
+      ]
+    },
+    {
+      "number": 32,
+      "title": "Pandigital products",
+      "topic": "Number Theory",
+      "source_files": [
+        "P32.py"
+      ]
+    },
+    {
+      "number": 33,
+      "title": "Digit cancelling fractions",
+      "topic": "Number Theory",
+      "source_files": [
+        "P33.py"
+      ]
+    },
+    {
+      "number": 34,
+      "title": "Digit factorials",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P34.py"
+      ]
+    },
+    {
+      "number": 35,
+      "title": "Circular primes",
+      "topic": "Number Theory",
+      "source_files": [
+        "P35.py"
+      ]
+    },
+    {
+      "number": 36,
+      "title": "Double-base palindromes",
+      "topic": "Number Theory",
+      "source_files": [
+        "P36.py"
+      ]
+    },
+    {
+      "number": 37,
+      "title": "Truncatable primes",
+      "topic": "Number Theory",
+      "source_files": [
+        "P37.py"
+      ]
+    },
+    {
+      "number": 38,
+      "title": "Pandigital multiples",
+      "topic": "Number Theory",
+      "source_files": [
+        "P38.py"
+      ]
+    },
+    {
+      "number": 39,
+      "title": "Integer right triangles",
+      "topic": "Geometry",
+      "source_files": [
+        "P39.py"
+      ]
+    },
+    {
+      "number": 40,
+      "title": "Champernowne's constant",
+      "topic": "Sequences",
+      "source_files": [
+        "P40.py"
+      ]
+    },
+    {
+      "number": 41,
+      "title": "Pandigital prime",
+      "topic": "Number Theory",
+      "source_files": [
+        "P41.py"
+      ]
+    },
+    {
+      "number": 42,
+      "title": "Coded triangle numbers",
+      "topic": "Number Theory",
+      "source_files": [
+        "P42.py"
+      ]
+    },
+    {
+      "number": 43,
+      "title": "Sub-string divisibility",
+      "topic": "Number Theory",
+      "source_files": [
+        "P43.py"
+      ]
+    },
+    {
+      "number": 44,
+      "title": "Pentagon numbers",
+      "topic": "Number Theory",
+      "source_files": [
+        "P44.py"
+      ]
+    },
+    {
+      "number": 45,
+      "title": "Triangular, pentagonal, and hexagonal",
+      "topic": "Number Theory",
+      "source_files": [
+        "P45.py"
+      ]
+    },
+    {
+      "number": 46,
+      "title": "Goldbach's other conjecture",
+      "topic": "Number Theory",
+      "source_files": [
+        "P46.py"
+      ]
+    },
+    {
+      "number": 47,
+      "title": "Distinct primes factors",
+      "topic": "Number Theory",
+      "source_files": [
+        "P47.py"
+      ]
+    },
+    {
+      "number": 48,
+      "title": "Self powers",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P48.py"
+      ]
+    },
+    {
+      "number": 49,
+      "title": "Prime permutations",
+      "topic": "Number Theory, Permutations",
+      "source_files": [
+        "P49.py"
+      ]
+    },
+    {
+      "number": 50,
+      "title": "Consecutive prime sum",
+      "topic": "Number Theory",
+      "source_files": [
+        "P50.py"
+      ]
+    },
+    {
+      "number": 51,
+      "title": "Prime digit replacements",
+      "topic": "Number Theory",
+      "source_files": [
+        "P51.py"
+      ]
+    },
+    {
+      "number": 52,
+      "title": "Permuted multiples",
+      "topic": "Number Theory, Permutations",
+      "source_files": [
+        "P52.py"
+      ]
+    },
+    {
+      "number": 53,
+      "title": "Combinatoric selections",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P53.py"
+      ]
+    },
+    {
+      "number": 54,
+      "title": "Poker hands",
+      "topic": "Game Theory, Probability",
+      "source_files": [
+        "P54.py"
+      ]
+    },
+    {
+      "number": 55,
+      "title": "Lychrel numbers",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P55.py"
+      ]
+    },
+    {
+      "number": 56,
+      "title": "Powerful digit sum",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P56.py"
+      ]
+    },
+    {
+      "number": 57,
+      "title": "Square root convergents",
+      "topic": "Number Theory, Fractions",
+      "source_files": [
+        "P57.py"
+      ]
+    },
+    {
+      "number": 58,
+      "title": "Spiral primes",
+      "topic": "Number Theory",
+      "source_files": [
+        "P58.py"
+      ]
+    },
+    {
+      "number": 59,
+      "title": "XOR decryption",
+      "topic": "Cryptography",
+      "source_files": [
+        "P59.py"
+      ]
+    },
+    {
+      "number": 60,
+      "title": "Prime pair sets",
+      "topic": "Number Theory",
+      "source_files": [
+        "P60.py"
+      ]
+    },
+    {
+      "number": 61,
+      "title": "Cyclical figurate numbers",
+      "topic": "Number Theory",
+      "source_files": [
+        "P61.cpp"
+      ]
+    },
+    {
+      "number": 62,
+      "title": "Cubic permutations",
+      "topic": "Number Theory",
+      "source_files": [
+        "P62.py"
+      ]
+    },
+    {
+      "number": 63,
+      "title": "Powerful digit counts",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P63.py"
+      ]
+    },
+    {
+      "number": 64,
+      "title": "Odd period square roots",
+      "topic": "Number Theory",
+      "source_files": [
+        "P64.py"
+      ]
+    },
+    {
+      "number": 65,
+      "title": "Convergents of \\( e \\)",
+      "topic": "Number Theory",
+      "source_files": [
+        "P65.py"
+      ]
+    },
+    {
+      "number": 66,
+      "title": "Diophantine equation",
+      "topic": "Number Theory",
+      "source_files": [
+        "P66.py"
+      ]
+    },
+    {
+      "number": 67,
+      "title": "Maximum path sum II",
+      "topic": "Dynamic Programming",
+      "source_files": [
+        "P67.py"
+      ]
+    },
+    {
+      "number": 68,
+      "title": "Magic 5-gon ring",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P68.cpp"
+      ]
+    },
+    {
+      "number": 69,
+      "title": "Totient maximum",
+      "topic": "Number Theory",
+      "source_files": [
+        "P69.py"
+      ]
+    },
+    {
+      "number": 70,
+      "title": "Totient permutation",
+      "topic": "Number Theory",
+      "source_files": [
+        "P70.py"
+      ]
+    },
+    {
+      "number": 71,
+      "title": "Ordered fractions",
+      "topic": "Number Theory",
+      "source_files": [
+        "P71.py"
+      ]
+    },
+    {
+      "number": 72,
+      "title": "Counting fractions",
+      "topic": "Number Theory",
+      "source_files": [
+        "P72.py"
+      ]
+    },
+    {
+      "number": 73,
+      "title": "Counting fractions in a range",
+      "topic": "Number Theory",
+      "source_files": [
+        "P73.py"
+      ]
+    },
+    {
+      "number": 74,
+      "title": "Digit factorial chains",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P74.py"
+      ]
+    },
+    {
+      "number": 75,
+      "title": "Singular integer right triangles",
+      "topic": "Geometry, Number Theory",
+      "source_files": [
+        "P75.py"
+      ]
+    },
+    {
+      "number": 76,
+      "title": "Counting summations",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P76.py"
+      ]
+    },
+    {
+      "number": 77,
+      "title": "Prime summations",
+      "topic": "Number Theory",
+      "source_files": [
+        "P77.py"
+      ]
+    },
+    {
+      "number": 78,
+      "title": "Coin partitions",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P78.py"
+      ]
+    },
+    {
+      "number": 79,
+      "title": "Passcode derivation",
+      "topic": "Logic, String Manipulation",
+      "source_files": [
+        "P79.py"
+      ]
+    },
+    {
+      "number": 80,
+      "title": "Square root digital expansion",
+      "topic": "Arithmetic",
+      "source_files": [
+        "P80.py"
+      ]
+    },
+    {
+      "number": 81,
+      "title": "Path sum: two ways",
+      "topic": "Dynamic Programming",
+      "source_files": [
+        "P81.py"
+      ]
+    },
+    {
+      "number": 82,
+      "title": "Path sum: three ways",
+      "topic": "Dynamic Programming",
+      "source_files": [
+        "P82.py"
+      ]
+    },
+    {
+      "number": 83,
+      "title": "Path sum: four ways",
+      "topic": "Dynamic Programming",
+      "source_files": [
+        "P83.py"
+      ]
+    },
+    {
+      "number": 84,
+      "title": "Monopoly odds",
+      "topic": "Probability, Simulation",
+      "source_files": [
+        "P84.py"
+      ]
+    },
+    {
+      "number": 85,
+      "title": "Counting rectangles",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P85.py"
+      ]
+    },
+    {
+      "number": 86,
+      "title": "Cuboid route",
+      "topic": "Geometry",
+      "source_files": [
+        "P86.py"
+      ]
+    },
+    {
+      "number": 87,
+      "title": "Prime power triples",
+      "topic": "Number Theory",
+      "source_files": [
+        "P87.py",
+        "P87B.py"
+      ]
+    },
+    {
+      "number": 88,
+      "title": "Product-sum numbers",
+      "topic": "Number Theory",
+      "source_files": [
+        "P88.py",
+        "P88B.py"
+      ]
+    },
+    {
+      "number": 89,
+      "title": "Roman numerals",
+      "topic": "String Manipulation",
+      "source_files": [
+        "P89.py"
+      ]
+    },
+    {
+      "number": 90,
+      "title": "Cube digit pairs",
+      "topic": "Combinatorics",
+      "source_files": [
+        "P90.py"
+      ]
+    },
+    {
+      "number": 91,
+      "title": "Right triangles with integer coordinates",
+      "topic": "Geometry",
+      "source_files": [
+        "P91.py"
+      ]
+    },
+    {
+      "number": 92,
+      "title": "Square digit chains",
+      "topic": "Number Theory",
+      "source_files": [
+        "p92.py"
+      ]
+    },
+    {
+      "number": 93,
+      "title": "Arithmetic expressions",
+      "topic": "Combinatorics, Arithmetic",
+      "source_files": [
+        "P93.py"
+      ]
+    },
+    {
+      "number": 94,
+      "title": "Almost equilateral triangles",
+      "topic": "Geometry",
+      "source_files": [
+        "P94.py"
+      ]
+    },
+    {
+      "number": 95,
+      "title": "Amicable chains",
+      "topic": "Number Theory",
+      "source_files": [
+        "P95.py"
+      ]
+    },
+    {
+      "number": 96,
+      "title": "Su Doku",
+      "topic": "Logic, Backtracking",
+      "source_files": [
+        "P96.py"
+      ]
+    },
+    {
+      "number": 97,
+      "title": "Large non-Mersenne prime",
+      "topic": "Number Theory",
+      "source_files": [
+        "P97.py"
+      ]
+    },
+    {
+      "number": 98,
+      "title": "Anagramic squares",
+      "topic": "Number Theory, String Manipulation",
+      "source_files": [
+        "P98.py",
+        "P98B.py",
+        "P98_variant.py"
+      ]
+    },
+    {
+      "number": 99,
+      "title": "Largest exponential",
+      "topic": "Number Theory",
+      "source_files": [
+        "P99.py"
+      ]
+    },
+    {
+      "number": 100,
+      "title": "Arranged probability",
+      "topic": "Probability",
+      "source_files": [
+        "P100.py"
+      ]
+    }
+  ],
+  "files": [
+    "036_overview.pdf",
+    "P100.py",
+    "P101.py",
+    "P102.ipynb",
+    "P102b.ipynb",
+    "P103.py",
+    "P103_variant.py",
+    "P104.c",
+    "P104.py",
+    "P104BF.c",
+    "P104BF.py",
+    "P104b.py",
+    "P105.py",
+    "P105_variant.py",
+    "P106.py",
+    "P106_variant.py",
+    "P107.py",
+    "P107_Kruskal.py",
+    "P107_nxKruskal.py",
+    "P107_prim_MST.py",
+    "P108.py",
+    "P109.png",
+    "P109.py",
+    "P110.cpp",
+    "P110.py",
+    "P111.cpp",
+    "P111.py",
+    "P112.py",
+    "P113.py",
+    "P114.cpp",
+    "P114.py",
+    "P115.cpp",
+    "P115.py",
+    "P116.cpp",
+    "P116.py",
+    "P117.cpp",
+    "P117.py",
+    "P119.cpp",
+    "P119.py",
+    "P120.R",
+    "P120.c",
+    "P120.cpp",
+    "P120.f",
+    "P120.go",
+    "P120.py",
+    "P121.c",
+    "P121.cpp",
+    "P121.f90",
+    "P121.py",
+    "P122.c",
+    "P122.cpp",
+    "P122.f90",
+    "P122.go",
+    "P122.py",
+    "P123.F90",
+    "P123.asm",
+    "P123.c",
+    "P123.cpp",
+    "P123.cuda",
+    "P123.go",
+    "P123.py",
+    "P125.R",
+    "P125.c",
+    "P125.cpp",
+    "P125.f90",
+    "P125.go",
+    "P125.py",
+    "P129.R",
+    "P129.c",
+    "P129.cpp",
+    "P129.go",
+    "P129.py",
+    "P129_cuda.cpp",
+    "P129_uppercase.cpp",
+    "P15.cpp",
+    "P16.py",
+    "P170.cpp",
+    "P170_sol2.cpp",
+    "P179.py",
+    "P18.py",
+    "P205.R",
+    "P205.c",
+    "P205.cpp",
+    "P205.f",
+    "P205.go",
+    "P205.py",
+    "P21.py",
+    "P22.py",
+    "P23.py",
+    "P24.py",
+    "P25.py",
+    "P26.py",
+    "P27.py",
+    "P28.py",
+    "P29.py",
+    "P30.py",
+    "P31.py",
+    "P32.py",
+    "P33.py",
+    "P34.py",
+    "P35.py",
+    "P36.py",
+    "P37.py",
+    "P38.py",
+    "P39.py",
+    "P40.py",
+    "P41.py",
+    "P42.py",
+    "P43.py",
+    "P44.py",
+    "P45.py",
+    "P46.py",
+    "P47.py",
+    "P48.py",
+    "P49.py",
+    "P50.py",
+    "P51.py",
+    "P52.py",
+    "P53.py",
+    "P54.py",
+    "P55.py",
+    "P56.py",
+    "P57.py",
+    "P58.py",
+    "P59.py",
+    "P60.py",
+    "P61.cpp",
+    "P62.py",
+    "P63.py",
+    "P64.py",
+    "P65.py",
+    "P66.py",
+    "P67.py",
+    "P68.cpp",
+    "P684.R",
+    "P684.c",
+    "P684.cpp",
+    "P684.f90",
+    "P684.go",
+    "P684.py",
+    "P686.R",
+    "P686.c",
+    "P686.cpp",
+    "P686.f90",
+    "P686.go",
+    "P686.py",
+    "P686b.c",
+    "P686b.py",
+    "P69.py",
+    "P70.py",
+    "P700.C",
+    "P700.F90",
+    "P700.R",
+    "P700.cpp",
+    "P700.go",
+    "P700.py",
+    "P71.py",
+    "P710.R",
+    "P710.c",
+    "P710.cpp",
+    "P710.f90",
+    "P710.go",
+    "P710.py",
+    "P710.rust",
+    "P710_slow.c",
+    "P710_slow.cpp",
+    "P710_slow.f90",
+    "P710_slow.go",
+    "P710_slow.py",
+    "P72.py",
+    "P73.py",
+    "P74.py",
+    "P75.py",
+    "P751.R",
+    "P751.c",
+    "P751.cpp",
+    "P751.f90",
+    "P751.go",
+    "P751.py",
+    "P76.py",
+    "P77.py",
+    "P78.py",
+    "P79.py",
+    "P80.py",
+    "P800.py",
+    "P804.py",
+    "P808.py",
+    "P81.py",
+    "P816.py",
+    "P82.py",
+    "P83.py",
+    "P836.R",
+    "P836.c",
+    "P836.cpp",
+    "P836.go",
+    "P836.py",
+    "P84.py",
+    "P845.py",
+    "P85.py",
+    "P86.py",
+    "P87.py",
+    "P87B.py",
+    "P88.py",
+    "P88B.py",
+    "P89.py",
+    "P90.py",
+    "P91.py",
+    "P93.py",
+    "P94.py",
+    "P95.py",
+    "P96.py",
+    "P97.py",
+    "P98.py",
+    "P98B.py",
+    "P98_variant.py",
+    "P99.py",
+    "functions.py",
+    "p10.py",
+    "p11.py",
+    "p12.py",
+    "p13.py",
+    "p14.py",
+    "p15.py",
+    "p19.py",
+    "p2.py",
+    "p206.py",
+    "p3.py",
+    "p4.py",
+    "p5.py",
+    "p6.py",
+    "p7.py",
+    "p8.py",
+    "p9.py",
+    "p92.py"
+  ]
+}

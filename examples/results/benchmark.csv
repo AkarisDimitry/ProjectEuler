@@ -1,0 +1,3 @@
+algorithm,limit,prime_count,seconds
+trial_division,50000,5133,0.033905667
+odd_sieve,50000,5133,0.000638708

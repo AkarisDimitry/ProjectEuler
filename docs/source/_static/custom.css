@@ -1,0 +1,14 @@
+/* Documentation accents shared with the GLPlot documentation. */
+.highlight { background-color: #f8f9fa; border-left: 4px solid #2c3e50; padding: 10px; }
+h1, h2, h3 { color: #2c3e50; }
+a { color: #2375a9; text-decoration: none; }
+a:hover { text-decoration: underline; }
+table th, table td { padding: 8px 12px; border: 1px solid #dfe5ed; }
+table th { background-color: #2c3e50; color: white; }
+dl.py { margin-bottom: 1.5em; }
+.admonition { border-left: 4px solid #8caed7; }
+.descclassname { color: #687e91; }
+.descname { font-weight: bold; color: #2c3e50; }
+.rst-content img { border-radius: 5px; max-width: 100%; }
+.rst-content figure { margin: 1.5em 0; }
+.wy-nav-content { max-width: 1050px; }

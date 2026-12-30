@@ -1,0 +1,452 @@
+[
+  {
+    "file": "primes1.zip",
+    "member": "primes1.txt",
+    "count": 1000000,
+    "first": 2,
+    "last": 15485863,
+    "text_bytes": 10375000,
+    "archive_bytes": 1815027
+  },
+  {
+    "file": "primes2.zip",
+    "member": "primes2.txt",
+    "count": 1000000,
+    "first": 15485867,
+    "last": 32452843,
+    "text_bytes": 10375000,
+    "archive_bytes": 1832785
+  },
+  {
+    "file": "primes3.zip",
+    "member": "primes3.txt",
+    "count": 1000000,
+    "first": 32452867,
+    "last": 49979687,
+    "text_bytes": 10375000,
+    "archive_bytes": 1838350
+  },
+  {
+    "file": "primes4.zip",
+    "member": "primes4.txt",
+    "count": 1000000,
+    "first": 49979693,
+    "last": 67867967,
+    "text_bytes": 10375000,
+    "archive_bytes": 1841901
+  },
+  {
+    "file": "primes5.zip",
+    "member": "primes5.txt",
+    "count": 1000000,
+    "first": 67867979,
+    "last": 86028121,
+    "text_bytes": 10375000,
+    "archive_bytes": 1842141
+  },
+  {
+    "file": "primes6.zip",
+    "member": "primes6.txt",
+    "count": 1000000,
+    "first": 86028157,
+    "last": 104395301,
+    "text_bytes": 10375000,
+    "archive_bytes": 1846315
+  },
+  {
+    "file": "primes7.zip",
+    "member": "primes7.txt",
+    "count": 1000000,
+    "first": 104395303,
+    "last": 122949823,
+    "text_bytes": 10375000,
+    "archive_bytes": 1848295
+  },
+  {
+    "file": "primes8.zip",
+    "member": "primes8.txt",
+    "count": 1000000,
+    "first": 122949829,
+    "last": 141650939,
+    "text_bytes": 10375000,
+    "archive_bytes": 1850281
+  },
+  {
+    "file": "primes9.zip",
+    "member": "primes9.txt",
+    "count": 1000000,
+    "first": 141650963,
+    "last": 160481183,
+    "text_bytes": 10375000,
+    "archive_bytes": 1849879
+  },
+  {
+    "file": "primes10.zip",
+    "member": "primes10.txt",
+    "count": 1000000,
+    "first": 160481219,
+    "last": 179424673,
+    "text_bytes": 10375000,
+    "archive_bytes": 1852820
+  },
+  {
+    "file": "primes11.zip",
+    "member": "primes11.txt",
+    "count": 1000000,
+    "first": 179424691,
+    "last": 198491317,
+    "text_bytes": 10375000,
+    "archive_bytes": 1852455
+  },
+  {
+    "file": "primes12.zip",
+    "member": "primes12.txt",
+    "count": 1000000,
+    "first": 198491329,
+    "last": 217645177,
+    "text_bytes": 10375000,
+    "archive_bytes": 1853358
+  },
+  {
+    "file": "primes13.zip",
+    "member": "primes13.txt",
+    "count": 1000000,
+    "first": 217645199,
+    "last": 236887691,
+    "text_bytes": 10375000,
+    "archive_bytes": 1855217
+  },
+  {
+    "file": "primes14.zip",
+    "member": "primes14.txt",
+    "count": 1000000,
+    "first": 236887699,
+    "last": 256203161,
+    "text_bytes": 10375000,
+    "archive_bytes": 1852075
+  },
+  {
+    "file": "primes15.zip",
+    "member": "primes15.txt",
+    "count": 1000000,
+    "first": 256203221,
+    "last": 275604541,
+    "text_bytes": 10375000,
+    "archive_bytes": 1855809
+  },
+  {
+    "file": "primes16.zip",
+    "member": "primes16.txt",
+    "count": 1000000,
+    "first": 275604547,
+    "last": 295075147,
+    "text_bytes": 10375000,
+    "archive_bytes": 1826995
+  },
+  {
+    "file": "primes17.zip",
+    "member": "primes17.txt",
+    "count": 1000000,
+    "first": 295075153,
+    "last": 314606869,
+    "text_bytes": 10375000,
+    "archive_bytes": 1836964
+  },
+  {
+    "file": "primes18.zip",
+    "member": "primes18.txt",
+    "count": 1000000,
+    "first": 314606891,
+    "last": 334214459,
+    "text_bytes": 10375000,
+    "archive_bytes": 1832034
+  },
+  {
+    "file": "primes19.zip",
+    "member": "primes19.txt",
+    "count": 1000000,
+    "first": 334214467,
+    "last": 353868013,
+    "text_bytes": 10375000,
+    "archive_bytes": 1838252
+  },
+  {
+    "file": "primes20.zip",
+    "member": "primes20.txt",
+    "count": 1000000,
+    "first": 353868019,
+    "last": 373587883,
+    "text_bytes": 10375000,
+    "archive_bytes": 1839088
+  },
+  {
+    "file": "primes21.zip",
+    "member": "primes21.txt",
+    "count": 1000000,
+    "first": 373587911,
+    "last": 393342739,
+    "text_bytes": 10375000,
+    "archive_bytes": 1838960
+  },
+  {
+    "file": "primes22.zip",
+    "member": "primes22.txt",
+    "count": 1000000,
+    "first": 393342743,
+    "last": 413158511,
+    "text_bytes": 10375000,
+    "archive_bytes": 1829695
+  },
+  {
+    "file": "primes23.zip",
+    "member": "primes23.txt",
+    "count": 1000000,
+    "first": 413158523,
+    "last": 433024223,
+    "text_bytes": 10375000,
+    "archive_bytes": 1830694
+  },
+  {
+    "file": "primes24.zip",
+    "member": "primes24.txt",
+    "count": 1000000,
+    "first": 433024253,
+    "last": 452930459,
+    "text_bytes": 10375000,
+    "archive_bytes": 1830799
+  },
+  {
+    "file": "primes25.zip",
+    "member": "primes25.txt",
+    "count": 1000000,
+    "first": 452930477,
+    "last": 472882027,
+    "text_bytes": 10375000,
+    "archive_bytes": 1841691
+  },
+  {
+    "file": "primes26.zip",
+    "member": "primes26.txt",
+    "count": 1000000,
+    "first": 472882049,
+    "last": 492876847,
+    "text_bytes": 10375000,
+    "archive_bytes": 1841762
+  },
+  {
+    "file": "primes27.zip",
+    "member": "primes27.txt",
+    "count": 1000000,
+    "first": 492876863,
+    "last": 512927357,
+    "text_bytes": 10375000,
+    "archive_bytes": 1832765
+  },
+  {
+    "file": "primes28.zip",
+    "member": "primes28.txt",
+    "count": 1000000,
+    "first": 512927377,
+    "last": 533000389,
+    "text_bytes": 10375000,
+    "archive_bytes": 1836862
+  },
+  {
+    "file": "primes29.zip",
+    "member": "primes29.txt",
+    "count": 1000000,
+    "first": 533000401,
+    "last": 553105243,
+    "text_bytes": 10375000,
+    "archive_bytes": 1832620
+  },
+  {
+    "file": "primes30.zip",
+    "member": "primes30.txt",
+    "count": 1000000,
+    "first": 553105253,
+    "last": 573259391,
+    "text_bytes": 10375000,
+    "archive_bytes": 1837248
+  },
+  {
+    "file": "primes31.zip",
+    "member": "primes31.txt",
+    "count": 1000000,
+    "first": 573259433,
+    "last": 593441843,
+    "text_bytes": 10375000,
+    "archive_bytes": 1843659
+  },
+  {
+    "file": "primes32.zip",
+    "member": "primes32.txt",
+    "count": 1000000,
+    "first": 593441861,
+    "last": 613651349,
+    "text_bytes": 10375000,
+    "archive_bytes": 1836687
+  },
+  {
+    "file": "primes33.zip",
+    "member": "primes33.txt",
+    "count": 1000000,
+    "first": 613651369,
+    "last": 633910099,
+    "text_bytes": 10375000,
+    "archive_bytes": 1835312
+  },
+  {
+    "file": "primes34.zip",
+    "member": "primes34.txt",
+    "count": 1000000,
+    "first": 633910111,
+    "last": 654188383,
+    "text_bytes": 10375000,
+    "archive_bytes": 1837436
+  },
+  {
+    "file": "primes35.zip",
+    "member": "primes35.txt",
+    "count": 1000000,
+    "first": 654188429,
+    "last": 674506081,
+    "text_bytes": 10375000,
+    "archive_bytes": 1841307
+  },
+  {
+    "file": "primes36.zip",
+    "member": "primes36.txt",
+    "count": 1000000,
+    "first": 674506111,
+    "last": 694847533,
+    "text_bytes": 10375000,
+    "archive_bytes": 1844694
+  },
+  {
+    "file": "primes37.zip",
+    "member": "primes37.txt",
+    "count": 1000000,
+    "first": 694847539,
+    "last": 715225739,
+    "text_bytes": 10375000,
+    "archive_bytes": 1844741
+  },
+  {
+    "file": "primes38.zip",
+    "member": "primes38.txt",
+    "count": 1000000,
+    "first": 715225741,
+    "last": 735632791,
+    "text_bytes": 10375000,
+    "archive_bytes": 1835303
+  },
+  {
+    "file": "primes39.zip",
+    "member": "primes39.txt",
+    "count": 1000000,
+    "first": 735632797,
+    "last": 756065159,
+    "text_bytes": 10375000,
+    "archive_bytes": 1837043
+  },
+  {
+    "file": "primes40.zip",
+    "member": "primes40.txt",
+    "count": 1000000,
+    "first": 756065179,
+    "last": 776531401,
+    "text_bytes": 10375000,
+    "archive_bytes": 1836072
+  },
+  {
+    "file": "primes41.zip",
+    "member": "primes41.txt",
+    "count": 1000000,
+    "first": 776531419,
+    "last": 797003413,
+    "text_bytes": 10375000,
+    "archive_bytes": 1836243
+  },
+  {
+    "file": "primes42.zip",
+    "member": "primes42.txt",
+    "count": 1000000,
+    "first": 797003437,
+    "last": 817504243,
+    "text_bytes": 10375000,
+    "archive_bytes": 1835793
+  },
+  {
+    "file": "primes43.zip",
+    "member": "primes43.txt",
+    "count": 1000000,
+    "first": 817504253,
+    "last": 838041641,
+    "text_bytes": 10375000,
+    "archive_bytes": 1836129
+  },
+  {
+    "file": "primes44.zip",
+    "member": "primes44.txt",
+    "count": 1000000,
+    "first": 838041647,
+    "last": 858599503,
+    "text_bytes": 10375000,
+    "archive_bytes": 1837165
+  },
+  {
+    "file": "primes45.zip",
+    "member": "primes45.txt",
+    "count": 1000000,
+    "first": 858599509,
+    "last": 879190747,
+    "text_bytes": 10375000,
+    "archive_bytes": 1840507
+  },
+  {
+    "file": "primes46.zip",
+    "member": "primes46.txt",
+    "count": 1000000,
+    "first": 879190841,
+    "last": 899809343,
+    "text_bytes": 10375000,
+    "archive_bytes": 1836879
+  },
+  {
+    "file": "primes47.zip",
+    "member": "primes47.txt",
+    "count": 1000000,
+    "first": 899809363,
+    "last": 920419813,
+    "text_bytes": 10375000,
+    "archive_bytes": 1837021
+  },
+  {
+    "file": "primes48.zip",
+    "member": "primes48.txt",
+    "count": 1000000,
+    "first": 920419823,
+    "last": 941083981,
+    "text_bytes": 10375000,
+    "archive_bytes": 1837528
+  },
+  {
+    "file": "primes49.zip",
+    "member": "primes49.txt",
+    "count": 1000000,
+    "first": 941083987,
+    "last": 961748927,
+    "text_bytes": 10375000,
+    "archive_bytes": 1837336
+  },
+  {
+    "file": "primes50.zip",
+    "member": "primes50.txt",
+    "count": 1000000,
+    "first": 961748941,
+    "last": 982451653,
+    "text_bytes": 10375000,
+    "archive_bytes": 1839855
+  }
+]
