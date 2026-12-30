@@ -2,6 +2,8 @@
 
 Reusable exact-arithmetic algorithms, a categorized study index, and the original multi-language Project Euler experiments. The supported Python package provides documented prime, divisor, sequence, partition, fraction, and path algorithms.
 
+Maintained by Juan Manuel Lombardi.
+
 [Documentation](https://akarisdimitry.github.io/ProjectEuler/) · [Mathematical gallery](https://akarisdimitry.github.io/ProjectEuler/gallery.html) · [Project Euler](https://projecteuler.net/)
 
 ![Animated visualization of mathematical patterns](examples/results/mathematical_patterns.gif)
