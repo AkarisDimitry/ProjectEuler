@@ -6,6 +6,33 @@ Reusable exact-arithmetic algorithms, a categorized study index, and the origina
 
 ![Animated visualization of mathematical patterns](examples/results/mathematical_patterns.gif)
 
+## Mathematical problem dashboards
+
+Sixteen problems represented in the historical solution archive are explored
+through four four-panel figures. Each plotted series, digit map and optimal path
+is computed from exact integer arithmetic or the original numerical data.
+
+### Prime structures and divisibility
+
+![Indexed primes, prime sums, triangular divisor records and consecutive prime sums](examples/results/problem_panels_number_theory.png)
+
+### Sequences and digit structures
+
+![Even Fibonacci terms, digit map of powers, Fibonacci digit threshold and modular self powers](examples/results/problem_panels_sequences.png)
+
+### Combinatorics and optimal paths
+
+![Lattice paths, maximum triangle route, coin combinations and integer partitions](examples/results/problem_panels_combinatorics.png)
+
+### Geometry and weighted grids
+
+![Pythagorean triangle, number spiral diagonals, perimeter multiplicities and minimum grid path](examples/results/problem_panels_geometry.png)
+
+The [machine-readable results](examples/results/problem_panels.json) record the
+exact answers, input dimensions and archived source files for all sixteen
+studies. Regenerate all four figures with `python examples/render_problem_panels.py`
+after installing the `examples` extra.
+
 ## Installation
 
 ```bash
@@ -58,6 +85,7 @@ pip install -e ".[dev,legacy,docs,examples]"
 pytest
 ruff check src tests examples
 python examples/render_gallery.py
+python examples/render_problem_panels.py
 sphinx-build -W -b html docs/source docs/_build/html
 ```
 

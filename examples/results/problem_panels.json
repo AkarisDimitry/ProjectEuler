@@ -1,0 +1,237 @@
+{
+  "number_theory": [
+    {
+      "problem": 7,
+      "topic": "Indexed primes",
+      "inputs": {
+        "index": 10001
+      },
+      "answer": 104743,
+      "source_files": [
+        "p7.py"
+      ]
+    },
+    {
+      "problem": 10,
+      "topic": "Prime summation",
+      "inputs": {
+        "exclusive_limit": 2000000
+      },
+      "answer": 142913828922,
+      "prime_count": 148933,
+      "source_files": [
+        "p10.py"
+      ]
+    },
+    {
+      "problem": 12,
+      "topic": "Triangular divisor threshold",
+      "inputs": {
+        "minimum_divisors_exclusive": 500
+      },
+      "answer": 76576500,
+      "index": 12375,
+      "divisor_count": 576,
+      "source_files": [
+        "p12.py"
+      ]
+    },
+    {
+      "problem": 50,
+      "topic": "Consecutive prime sums",
+      "inputs": {
+        "exclusive_limit": 1000000
+      },
+      "answer": 997651,
+      "length": 543,
+      "first_prime": 7,
+      "last_prime": 3931,
+      "source_files": [
+        "P50.py"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "problem": 2,
+      "topic": "Even Fibonacci terms",
+      "inputs": {
+        "maximum": 4000000
+      },
+      "answer": 4613732,
+      "even_terms": 11,
+      "source_files": [
+        "p2.py"
+      ]
+    },
+    {
+      "problem": 16,
+      "topic": "Power digit sum",
+      "inputs": {
+        "base": 2,
+        "exponent": 1000
+      },
+      "answer": 1366,
+      "decimal_digits": 302,
+      "source_files": [
+        "P16.py"
+      ]
+    },
+    {
+      "problem": 25,
+      "topic": "Fibonacci digit threshold",
+      "inputs": {
+        "digits": 1000
+      },
+      "answer": 4782,
+      "source_files": [
+        "P25.py"
+      ]
+    },
+    {
+      "problem": 48,
+      "topic": "Self powers",
+      "inputs": {
+        "terms": 1000,
+        "modulus": 10000000000
+      },
+      "answer": 9110846700,
+      "source_files": [
+        "P48.py"
+      ]
+    }
+  ],
+  "combinatorics": [
+    {
+      "problem": 15,
+      "topic": "Lattice paths",
+      "inputs": {
+        "width": 20,
+        "height": 20
+      },
+      "answer": 137846528820,
+      "source_files": [
+        "P15.cpp",
+        "p15.py"
+      ]
+    },
+    {
+      "problem": 18,
+      "topic": "Maximum triangle path",
+      "inputs": {
+        "data": "files/problem18.txt"
+      },
+      "answer": 1074,
+      "selected_values": [
+        75,
+        64,
+        82,
+        87,
+        82,
+        75,
+        73,
+        28,
+        83,
+        32,
+        91,
+        78,
+        58,
+        73,
+        93
+      ],
+      "source_files": [
+        "P18.py"
+      ]
+    },
+    {
+      "problem": 31,
+      "topic": "Coin sums",
+      "inputs": {
+        "amount": 200,
+        "denominations": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          200
+        ]
+      },
+      "answer": 73682,
+      "source_files": [
+        "P31.py"
+      ]
+    },
+    {
+      "problem": 76,
+      "topic": "Integer summations",
+      "inputs": {
+        "integer": 100,
+        "minimum_parts": 2
+      },
+      "answer": 190569291,
+      "source_files": [
+        "P76.py"
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "problem": 9,
+      "topic": "Pythagorean triplet",
+      "inputs": {
+        "perimeter": 1000
+      },
+      "answer": 31875000,
+      "sides": [
+        200,
+        375,
+        425
+      ],
+      "source_files": [
+        "p9.py"
+      ]
+    },
+    {
+      "problem": 28,
+      "topic": "Spiral diagonal sum",
+      "inputs": {
+        "side": 1001
+      },
+      "answer": 669171001,
+      "source_files": [
+        "P28.py"
+      ]
+    },
+    {
+      "problem": 39,
+      "topic": "Right-triangle multiplicities",
+      "inputs": {
+        "maximum_perimeter": 1000
+      },
+      "answer": 840,
+      "triangles": 8,
+      "source_files": [
+        "P39.py"
+      ]
+    },
+    {
+      "problem": 81,
+      "topic": "Weighted grid path",
+      "inputs": {
+        "data": "files/problem81.txt",
+        "moves": [
+          "right",
+          "down"
+        ]
+      },
+      "answer": 427337,
+      "visited_cells": 159,
+      "source_files": [
+        "P81.py"
+      ]
+    }
+  ]
+}
